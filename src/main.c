@@ -56,7 +56,9 @@ int main(int argc,char *argv[]){
     }
 
     Init_jpeg();
+
     jpeg_decoder();
+    
     printf("Targeted jpeg file (at %s) has been successfully transformed to bmp file (at %s) \n",input_path,output_path);
     printf("Thank you...\n");
     return 0;
